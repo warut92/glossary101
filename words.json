@@ -22678,5 +22678,9 @@
   {
     "english": "single click",
     "thai": "คลิกเดียว"
+  }, 
+  {
+    "english": "generic application name",
+    "thai": "ชื่อทั่วไปของโปรแกรม"
   }
 ]
