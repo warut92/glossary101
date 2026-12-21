@@ -108,7 +108,7 @@ function displayResults() {
 
     const prog = document.createElement("span");
     prog.classList.add("program");
-    prog.textContent = "📦 " + item.program;
+    prog.textContent = "📦 " + item.program + "  ⚖️ " + item.license;
     if (item.context) {
       const ctx = document.createElement("span");
       ctx.classList.add("context");
