@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🐭อภิธานศัพท์ Xfce</title>
+  <script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .nav { font-size: 16px; text-align: center; margin-bottom: 10px; }
+    .nav a { color: #8ab4f8; }
+    .controls { display: flex; gap: 8px; }
+    .controls input { flex: 1; }
+    select {
+      font: 18px Inconsolata, monospace;
+      color: aliceblue;
+      background-color: #303030;
+      border: 2px solid blue;
+      max-width: 35%;
+    }
+    #count { font-size: 14px; color: #aaa; margin: 8px 0; }
+    .entry { padding: 6px 0; border-bottom: 1px solid #444; }
+    .program { display: block; font-size: 13px; color: #9fd29f; margin-top: 2px; }
+    .context { font-size: 13px; color: #d2b48c; }
+    mark { background: #c9a400; color: #000; }
+  </style>
+</head>
+<body>
+  <center>🐭 อภิธานศัพท์ Xfce</center>
+  <div class="nav">
+    คำแปลภาษาไทยจากโปรแกรมของ <a href="https://gitlab.xfce.org" target="_blank" rel="noopener">Xfce</a>
+    · <a href="index.html">อภิธานศัพท์โอเพนซอร์สซอฟต์แวร์</a>
+  </div>
+  <div class="controls">
+    <input type="text" id="search" placeholder="คำค้นหา...">
+    <select id="program"><option value="">ทุกโปรแกรม</option></select>
+  </div>
+  <div id="count"></div>
+  <div id="results"></div>
+  <script src="./xfce.js"></script>
+</body>
+</html>
